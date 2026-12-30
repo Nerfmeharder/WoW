@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: FactionChatFilter
+## Notes: Hides opposite faction /s, /y, /e in Dalaran and Shattrath City. Includes minimap toggle button and blocked counter. Created by Nerfmeharder.
+## Author: Nerfmeharder
+## Version: 1
+## SavedVariables: FactionChatFilterDB
+
+FactionChatFilter.lua
