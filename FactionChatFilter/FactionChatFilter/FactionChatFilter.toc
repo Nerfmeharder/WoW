@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: FactionChatFilter
+## Notes: Filters opposite-faction chat in neutral cities and blocks duplicate spam (2s block / 5s reset).
+## Notes-ltLT: Filtruoja priešingos frakcijos žinutes neutraliuose miestuose ir blokuoja pasikartojantį spamą.
+## Author: Nerfmeharder
+## Version: 2.0
+## SavedVariables: FactionChatFilterDB
+
+FactionChatFilter.lua
