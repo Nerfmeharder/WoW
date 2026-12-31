@@ -41,72 +41,72 @@ local localeStrings = {
         commandsLine = "Commands: /fcf, /fcf stats, /fcf debug",
         statsLine = "Blocked messages: |cff33ff99%d|r (session)  |  |cffffcc00%d|r (total)",
         btnReset = "Reset counter",
-        btnResetTip = "Resets both session and total blocked message counters to 0 and clears spam cache.",
+        btnResetTip = "Resets session and total counters to 0 and clears spam cache.",
         btnLang = "Lithuanian",
-        btnLangTip = "Switch addon UI and messages to Lithuanian.",
+        btnLangTip = "Switch UI and chat messages to Lithuanian.",
         langSwitched = "|cff33ff99[FactionChatFilter]|r Language switched to Lithuanian.",
         btnDiscord = "Discord: vytautas1992",
-        btnDiscordTip = "Show Discord profile link so you can copy it (Ctrl+C).",
+        btnDiscordTip = "Open a box with the Discord link so you can copy it (Ctrl+C).",
         discordPopupText = "Discord profile link for vytautas1992 (Ctrl+C to copy):",
         discordChatMsg = "|cff5865F2[FactionChatFilter]|r Discord: vytautas1992 — %s",
-        cbCityOnly = "Only in neutral cities (Dalaran, Shattrath City)",
-        cbCityOnlyTip = "When checked, opposite faction /s, /y, /e are hidden only in Dalaran and Shattrath City. When unchecked, faction filtering is OFF.",
-        cbAntiSpam = "Anti-spam (hide duplicate within 2s, allow after 5s)",
-        cbAntiSpamTip = "Shows only the first identical message from the same player within 2 seconds; allows it again after 5 seconds.",
-        cbPauseSpam = "Pause anti-spam in combat / BG / Arena / Raid / Party",
-        cbPauseSpamTip = "Automatically disables anti-spam during combat, Battlegrounds, Arenas, Dungeons, and Raids so urgent calls are never hidden.",
+        cbCityOnly = "Faction filter in Dalaran & Shattrath only",
+        cbCityOnlyTip = "Hides opposite-faction /s, /y, and emotes in neutral cities. Uncheck to turn this filter off.",
+        cbAntiSpam = "Anti-spam (2s block, 5s cooldown)",
+        cbAntiSpamTip = "Blocks repeated messages from the same player within 2s and allows them again after 5s. Guild, party, and raid tabs are untouched.",
+        cbPauseSpam = "Pause anti-spam in combat & instances",
+        cbPauseSpamTip = "Pauses anti-spam during combat, BGs, arenas, dungeons, and raids so callouts aren't missed.",
         cbMinimap = "Show minimap button",
-        cbMinimapTip = "Show or hide the draggable minimap button.",
-        loginMsg = "|cffffff00[System]|r You are using |cff33ff99FactionChatFilter|r, created by |cffff9900Nerfmeharder|r.",
-        cityEnterMsg = "|cffffff00[System]|r In this city (%s), you will not see opposite faction player messages.",
-        cityExitMsg = "|cffffff00[System]|r You left %s. Opposite faction player messages will now be visible.",
-        statsChat = "|cff33ff99[FactionChatFilter]|r Blocked messages: %d (session), %d (total).",
-        resetChat = "|cff33ff99[FactionChatFilter]|r Blocked message counter and spam cache reset.",
-        debugOn = "|cff33ff99[FactionChatFilter]|r Debug logging ENABLED.",
-        debugOff = "|cff33ff99[FactionChatFilter]|r Debug logging DISABLED.",
+        cbMinimapTip = "Show or hide the button next to the minimap.",
+        loginMsg = "|cffffff00[System]|r FactionChatFilter is active — created by |cffff9900Nerfmeharder|r.",
+        cityEnterMsg = "|cffffff00[System]|r In %s, opposite-faction /s, /y, and emotes are hidden.",
+        cityExitMsg = "|cffffff00[System]|r You left %s. Opposite-faction messages are visible again.",
+        statsChat = "|cff33ff99[FactionChatFilter]|r Blocked: %d (session), %d (total).",
+        resetChat = "|cff33ff99[FactionChatFilter]|r Counter reset and spam cache cleared.",
+        debugOn = "|cff33ff99[FactionChatFilter]|r Debug logging enabled.",
+        debugOff = "|cff33ff99[FactionChatFilter]|r Debug logging disabled.",
         helpHeader = "|cff33ff99[FactionChatFilter]|r Commands:",
-        helpStats = "  /fcf stats - show blocked message count",
         helpOptions = "  /fcf - open settings",
+        helpStats = "  /fcf stats - show blocked message count",
         helpDebug = "  /fcf debug - toggle chat event debug log",
         mmBlocked = "Blocked: %d session / %d total",
         mmLeft = "Left-Click: Open settings",
         mmDrag = "Drag: Move button around minimap",
     },
     lt = {
-        authorLine = "|cffffcc00Addoną sukūrė:|r |cffff9900Nerfmeharder|r",
+        authorLine = "|cffffcc00Sukūrė:|r |cffff9900Nerfmeharder|r",
         commandsLine = "Komandos: /fcf, /fcf stats, /fcf debug",
-        statsLine = "Užblokuota žinučių: |cff33ff99%d|r (sesija)  |  |cffffcc00%d|r (viso)",
-        btnReset = "Nunulinti skaitliuką",
-        btnResetTip = "Nunulina sesijos ir bendrą užblokuotų žinučių skaitliuką bei išvalo spam kešą.",
+        statsLine = "Užblokuota žinučių: |cff33ff99%d|r (sesijoje)  |  |cffffcc00%d|r (iš viso)",
+        btnReset = "Išvalyti skaitliuką",
+        btnResetTip = "Atstato sesijos ir bendrą skaitliuką į 0 bei išvalo spam atmintį.",
         btnLang = "English",
-        btnLangTip = "Perjungti addono sąsają ir pranešimus į anglų kalbą.",
+        btnLangTip = "Perjungia lango ir pranešimų kalbą į anglų.",
         langSwitched = "|cff33ff99[FactionChatFilter]|r Kalba pakeista į anglų.",
         btnDiscord = "Discord: vytautas1992",
-        btnDiscordTip = "Parodo Discord profilio nuorodą, kad galėtum nukopijuoti (Ctrl+C).",
-        discordPopupText = "Discord profilio nuoroda (vytautas1992) — Ctrl+C nukopijuoti:",
+        btnDiscordTip = "Atidaro langą su Discord nuoroda, kad galėtum nukopijuoti (Ctrl+C).",
+        discordPopupText = "Discord nuoroda (vytautas1992) — Ctrl+C nukopijuoti:",
         discordChatMsg = "|cff5865F2[FactionChatFilter]|r Discord: vytautas1992 — %s",
-        cbCityOnly = "Tik neutraliuose miestuose (Dalaran, Shattrath City)",
-        cbCityOnlyTip = "Kai pažymėta, kitos frakcijos /s, /y, /e slepiamos tik Dalaran ir Shattrath City. Kai nepažymėta - frakcijos filtras IŠJUNGTAS.",
-        cbAntiSpam = "Anti-spam (slepti dublikatus per 2s, vėl rodyti po 5s)",
-        cbAntiSpamTip = "Rodo tik 1-ą vienodą to paties žaidėjo žinutę per 2 sek.; po 5 sek. vėl leidžia rodyti.",
-        cbPauseSpam = "Pristabdyti anti-spam kovoje / BG / Arenoje / Reide",
-        cbPauseSpamTip = "Automatiškai išjungia anti-spam kovoje, Battleground, Arenoje, Dungeon ir Raid, kad nepraleistum skubių šaukinių (pvz., inc lm, help).",
-        cbMinimap = "Rodyti mygtuką prie minimap",
-        cbMinimapTip = "Parodo arba paslepia tempiamą mygtuką prie minimap.",
-        loginMsg = "|cffffff00[System]|r Naudojate |cff33ff99FactionChatFilter|r addoną, kurį sukūrė |cffff9900Nerfmeharder|r.",
-        cityEnterMsg = "|cffffff00[System]|r Šiame mieste (%s) jūs nematysite kitos frakcijos žaidėjų žinučių.",
-        cityExitMsg = "|cffffff00[System]|r Išėjote iš %s. Kitos frakcijos žaidėjų žinutės dabar bus matomos.",
-        statsChat = "|cff33ff99[FactionChatFilter]|r Užblokuota žinučių: %d (sesija), %d (viso).",
-        resetChat = "|cff33ff99[FactionChatFilter]|r Užblokuotų žinučių skaitliukas ir spam kešas nunulinti.",
-        debugOn = "|cff33ff99[FactionChatFilter]|r Debug žurnalas ĮJUNGTAS.",
-        debugOff = "|cff33ff99[FactionChatFilter]|r Debug žurnalas IŠJUNGTAS.",
+        cbCityOnly = "Frakcijų filtras tik Dalaran ir Shattrath",
+        cbCityOnlyTip = "Kai įjungta, šiuose miestuose nematysite kitos frakcijos /s, /y ir emocijų. Kai išjungta — šis filtras neveikia.",
+        cbAntiSpam = "Anti-spam (2 sek. blokas, 5 sek. pauzė)",
+        cbAntiSpamTip = "Blokuoja pasikartojančias to paties žaidėjo žinutes per 2 sek.; vėl leidžia po 5 sek. Gildijos, grupės ir reido skirtukų neliečia.",
+        cbPauseSpam = "Pristabdyti anti-spam kovoje ir instansuose",
+        cbPauseSpamTip = "Automatiškai išjungia anti-spam kovoje, BG, arenoje, požemiuose ir reiduose, kad nepraleistum šaukinių.",
+        cbMinimap = "Rodyti minimap mygtuką",
+        cbMinimapTip = "Parodo arba paslepia mygtuką prie minimap.",
+        loginMsg = "|cffffff00[System]|r FactionChatFilter aktyvus — sukūrė |cffff9900Nerfmeharder|r.",
+        cityEnterMsg = "|cffffff00[System]|r Mieste %s kitos frakcijos /s, /y ir emocijos slepiamos.",
+        cityExitMsg = "|cffffff00[System]|r Išėjote iš %s. Kitos frakcijos žinutės vėl matomos.",
+        statsChat = "|cff33ff99[FactionChatFilter]|r Užblokuota: %d (sesijoje), %d (iš viso).",
+        resetChat = "|cff33ff99[FactionChatFilter]|r Skaitliukas atstatytas, spam atmintis išvalyta.",
+        debugOn = "|cff33ff99[FactionChatFilter]|r Debug žurnalas įjungtas.",
+        debugOff = "|cff33ff99[FactionChatFilter]|r Debug žurnalas išjungtas.",
         helpHeader = "|cff33ff99[FactionChatFilter]|r Komandos:",
-        helpStats = "  /fcf stats - parodyti užblokuotų žinučių skaičių",
         helpOptions = "  /fcf - atidaryti nustatymus",
-        helpDebug = "  /fcf debug - įjungti/išjungti įvykių tikrinimą",
-        mmBlocked = "Užblokuota: %d sesija / %d viso",
-        mmLeft = "Kairys mygtukas: Atidaryti nustatymus",
-        mmDrag = "Temti: Perkelti mygtuką aplink minimap",
+        helpStats = "  /fcf stats - parodyti užblokuotų žinučių skaičių",
+        helpDebug = "  /fcf debug - įjungti arba išjungti įvykių tikrinimą",
+        mmBlocked = "Užblokuota: %d sesijoje / %d iš viso",
+        mmLeft = "Kairys paspaudimas: Atidaryti nustatymus",
+        mmDrag = "Tempimas: Perkelti mygtuką aplink minimap",
     },
 }
 
@@ -426,14 +426,27 @@ local function IncrementBlockedCounter()
     end
 end
 
+local function IsGroupOrGuildEvent(event)
+    return event == "CHAT_MSG_GUILD"
+        or event == "CHAT_MSG_PARTY"
+        or event == "CHAT_MSG_PARTY_LEADER"
+        or event == "CHAT_MSG_RAID"
+        or event == "CHAT_MSG_RAID_LEADER"
+end
+
 local function FactionFilter(self, event, msg, author, language, _, _, _, _, channelName)
+    if IsGroupOrGuildEvent(event) then
+        return false
+    end
+
     local factionActive = IsFactionFilterActiveHere()
     local spamPaused = IsAntiSpamPaused()
 
     if FactionChatFilterDB and FactionChatFilterDB.debugMode then
         DEFAULT_CHAT_FRAME:AddMessage(string.format(
-            "|cff888888[FCF Debug]|r ev=%s factionActive=%s spamPaused=%s lang=%s author=%s",
-            tostring(event), tostring(factionActive), tostring(spamPaused), tostring(language), tostring(author)
+            "|cff888888[FCF Debug]|r frame=%s ev=%s factionActive=%s spamPaused=%s lang=%s author=%s",
+            tostring(self and self:GetName()), tostring(event), tostring(factionActive),
+            tostring(spamPaused), tostring(language), tostring(author)
         ))
     end
 
@@ -455,11 +468,6 @@ local filteredEvents = {
     "CHAT_MSG_YELL",
     "CHAT_MSG_EMOTE",
     "CHAT_MSG_CHANNEL",
-    "CHAT_MSG_PARTY",
-    "CHAT_MSG_PARTY_LEADER",
-    "CHAT_MSG_RAID",
-    "CHAT_MSG_RAID_LEADER",
-    "CHAT_MSG_GUILD",
 }
 
 for _, ev in ipairs(filteredEvents) do
@@ -558,33 +566,38 @@ minimapBtn:SetScript("OnLeave", function()
 end)
 
 -- ============================================================================
--- Interface -> AddOns Options Panel
+-- Interface -> AddOns Options Panel (Polished Layout)
 -- ============================================================================
 optionsPanel = CreateFrame("Frame", "FactionChatFilterOptionsPanel", UIParent)
 optionsPanel.name = "FactionChatFilter"
 
 local title = optionsPanel:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
-title:SetPoint("TOPLEFT", 16, -16)
+title:SetPoint("TOPLEFT", 18, -16)
 title:SetText("FactionChatFilter")
-ApplyFontSafe(title, 16, "")
+ApplyFontSafe(title, 17, "")
 
 local authorText = optionsPanel:CreateFontString(nil, "ARTWORK", "GameFontNormal")
-authorText:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -8)
+authorText:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -6)
 ApplyFontSafe(authorText, 12, "")
 
-local commandsText = optionsPanel:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
-commandsText:SetPoint("TOPLEFT", authorText, "BOTTOMLEFT", 0, -4)
+local commandsText = optionsPanel:CreateFontString(nil, "ARTWORK", "GameFontDisableSmall")
+commandsText:SetPoint("TOPLEFT", authorText, "BOTTOMLEFT", 0, -3)
 ApplyFontSafe(commandsText, 10, "")
 
+local headerDivider = optionsPanel:CreateTexture(nil, "ARTWORK")
+headerDivider:SetHeight(1)
+headerDivider:SetPoint("TOPLEFT", commandsText, "BOTTOMLEFT", 0, -10)
+headerDivider:SetPoint("RIGHT", optionsPanel, "RIGHT", -18, 0)
+headerDivider:SetTexture(1, 1, 1, 0.16)
+
 local statsText = optionsPanel:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
-statsText:SetPoint("TOPLEFT", commandsText, "BOTTOMLEFT", 0, -10)
+statsText:SetPoint("TOPLEFT", headerDivider, "BOTTOMLEFT", 0, -10)
 ApplyFontSafe(statsText, 12, "")
 
 local resetBtn = CreateFrame("Button", "FactionChatFilterResetBtn", optionsPanel, "UIPanelButtonTemplate")
-resetBtn:SetWidth(150)
-resetBtn:SetHeight(22)
-resetBtn:SetPoint("TOPLEFT", statsText, "BOTTOMLEFT", 0, -8)
-ApplyFontSafe(resetBtn:GetFontString(), 11, "")
+resetBtn:SetWidth(160)
+resetBtn:SetHeight(24)
+resetBtn:SetPoint("TOPLEFT", statsText, "BOTTOMLEFT", 0, -10)
 resetBtn:SetScript("OnClick", ResetCountersAndCache)
 resetBtn:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
@@ -592,15 +605,12 @@ resetBtn:SetScript("OnEnter", function(self)
     ApplyTooltipFontSafe()
     GameTooltip:Show()
 end)
-resetBtn:SetScript("OnLeave", function()
-    GameTooltip:Hide()
-end)
+resetBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
 local langBtn = CreateFrame("Button", "FactionChatFilterLangBtn", optionsPanel, "UIPanelButtonTemplate")
-langBtn:SetWidth(105)
-langBtn:SetHeight(22)
-langBtn:SetPoint("LEFT", resetBtn, "RIGHT", 6, 0)
-ApplyFontSafe(langBtn:GetFontString(), 11, "")
+langBtn:SetWidth(108)
+langBtn:SetHeight(24)
+langBtn:SetPoint("LEFT", resetBtn, "RIGHT", 8, 0)
 langBtn:SetScript("OnClick", function()
     EnsureValidDB()
     FactionChatFilterDB.useLithuanian = not FactionChatFilterDB.useLithuanian
@@ -614,15 +624,12 @@ langBtn:SetScript("OnEnter", function(self)
     ApplyTooltipFontSafe()
     GameTooltip:Show()
 end)
-langBtn:SetScript("OnLeave", function()
-    GameTooltip:Hide()
-end)
+langBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
 local discordBtn = CreateFrame("Button", "FactionChatFilterDiscordBtn", optionsPanel, "UIPanelButtonTemplate")
-discordBtn:SetWidth(175)
-discordBtn:SetHeight(22)
-discordBtn:SetPoint("LEFT", langBtn, "RIGHT", 6, 0)
-ApplyFontSafe(discordBtn:GetFontString(), 11, "")
+discordBtn:SetWidth(182)
+discordBtn:SetHeight(24)
+discordBtn:SetPoint("LEFT", langBtn, "RIGHT", 8, 0)
 discordBtn:SetScript("OnClick", ShowDiscordLink)
 discordBtn:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
@@ -630,14 +637,26 @@ discordBtn:SetScript("OnEnter", function(self)
     ApplyTooltipFontSafe()
     GameTooltip:Show()
 end)
-discordBtn:SetScript("OnLeave", function()
-    GameTooltip:Hide()
-end)
+discordBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
-local function CreateCheckbox(nameSuffix, yOffset, key, onClickExtra)
+local listDivider = optionsPanel:CreateTexture(nil, "ARTWORK")
+listDivider:SetHeight(1)
+listDivider:SetPoint("TOPLEFT", resetBtn, "BOTTOMLEFT", 0, -14)
+listDivider:SetPoint("RIGHT", optionsPanel, "RIGHT", -18, 0)
+listDivider:SetTexture(1, 1, 1, 0.12)
+
+local function CreateCheckbox(nameSuffix, anchorTo, yOffset, key, onClickExtra)
     local cb = CreateFrame("CheckButton", "FactionChatFilterCB_" .. nameSuffix, optionsPanel, "InterfaceOptionsCheckButtonTemplate")
-    cb:SetPoint("TOPLEFT", 16, yOffset)
-    ApplyFontSafe(getglobal(cb:GetName() .. "Text"), 12, "")
+    cb:SetPoint("TOPLEFT", anchorTo, "BOTTOMLEFT", 0, yOffset)
+    local fs = getglobal(cb:GetName() .. "Text")
+    if fs then
+        fs:SetWidth(430)
+        fs:SetJustifyH("LEFT")
+        if fs.SetWordWrap then
+            fs:SetWordWrap(true)
+        end
+        ApplyFontSafe(fs, 12, "")
+    end
 
     cb:SetScript("OnClick", function(self)
         local checked = self:GetChecked() and true or false
@@ -650,19 +669,28 @@ local function CreateCheckbox(nameSuffix, yOffset, key, onClickExtra)
     return cb
 end
 
-local cbCityOnly = CreateCheckbox("cityOnly", -138, "cityOnly", function()
+local cbCityOnly = CreateCheckbox("cityOnly", listDivider, -14, "cityOnly", function()
     CheckCityAnnouncement(true)
     UpdateMinimapButton()
 end)
-local cbAntiSpam = CreateCheckbox("antiSpamEnabled", -174, "antiSpamEnabled", function()
+local cbAntiSpam = CreateCheckbox("antiSpamEnabled", cbCityOnly, -10, "antiSpamEnabled", function()
     UpdateMinimapButton()
 end)
-local cbPauseSpam = CreateCheckbox("pauseSpamInCombatOrInstance", -210, "pauseSpamInCombatOrInstance", function()
+local cbPauseSpam = CreateCheckbox("pauseSpamInCombatOrInstance", cbAntiSpam, -10, "pauseSpamInCombatOrInstance", function()
     optionsPanel.refresh()
 end)
-local cbMinimap = CreateCheckbox("showMinimap", -246, "showMinimap", function()
+local cbMinimap = CreateCheckbox("showMinimap", cbPauseSpam, -10, "showMinimap", function()
     UpdateMinimapButton()
 end)
+
+local function FitButtonFont(btn, maxWidth)
+    local fs = btn:GetFontString()
+    if not fs then return end
+    ApplyFontSafe(fs, 11, "")
+    if fs:GetStringWidth() > (maxWidth - 14) then
+        ApplyFontSafe(fs, 10, "")
+    end
+end
 
 local function ApplyLocaleToPanel()
     local s = GetStrings()
@@ -675,13 +703,13 @@ local function ApplyLocaleToPanel()
     langBtn:SetText(s.btnLang)
     discordBtn:SetText(s.btnDiscord)
 
-    ApplyFontSafe(title, 16, "")
+    ApplyFontSafe(title, 17, "")
     ApplyFontSafe(authorText, 12, "")
     ApplyFontSafe(commandsText, 10, "")
     ApplyFontSafe(statsText, 12, "")
-    ApplyFontSafe(resetBtn:GetFontString(), 11, "")
-    ApplyFontSafe(langBtn:GetFontString(), 11, "")
-    ApplyFontSafe(discordBtn:GetFontString(), 11, "")
+    FitButtonFont(resetBtn, 160)
+    FitButtonFont(langBtn, 108)
+    FitButtonFont(discordBtn, 182)
 
     local labels = {
         { cbCityOnly, s.cbCityOnly, s.cbCityOnlyTip },
