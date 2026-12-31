@@ -1,4 +1,3 @@
-Angliškai
 Author: Created by: Nerfmeharder
 
 Commands: Commands: /fcf, /fcf stats, /fcf debug
